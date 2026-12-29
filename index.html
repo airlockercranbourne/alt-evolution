@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ALT Evolution | Air Locker Training Cranbourne</title>
+<meta name="description" content="ALT Evolution. The 6 week challenge at Air Locker Training Cranbourne. Starts 8 February 2027.">
+<meta property="og:title" content="ALT Evolution">
+<meta property="og:description" content="6 week challenge. Starts 8 February 2027. Stronger than you believe.">
+<meta property="og:image" content="https://airlockercranbourne.github.io/alt-evolution/icon-512.png">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="ALT Evolution">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#000;--card:#0c1220;--card2:#151e33;--line:#22304f;--txt:#fff;--mut:#a3b1cf;--blue:#1f5fff;--deep:#0033a6;--sky:#9fc3f5;--good:#4fd1a5;--warn:#ffd479}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--txt);font:400 15px/1.5 Poppins,-apple-system,"Segoe UI",Roboto,sans-serif}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.hd{font-family:"Barlow Condensed","Arial Narrow",Impact,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+.logo{display:inline-block;text-align:left}.logo b{display:block;color:#fff}.logo i{display:block;color:var(--blue);margin-top:-.12em}
+header{position:sticky;top:0;z-index:5;background:#000;border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 16px 10px}
+.in{max-width:560px;margin:0 auto}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header .hd{font-size:25px;white-space:nowrap}header .hd span{color:var(--blue)}
+header small{color:var(--sky);font-size:12px;display:block}
+.who{background:var(--card2);border:0;border-radius:99px;padding:8px 14px;font-weight:600;font-size:13px;max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+main{padding:16px 16px calc(100px + env(safe-area-inset-bottom))}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#05080f;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav .in{display:flex}
+nav button{flex:1;background:none;border:0;color:var(--mut);font-size:11px;font-weight:500;padding:9px 2px 8px;min-height:56px}
+nav svg{display:block;margin:0 auto 2px;width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav .on{color:var(--sky);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.card h3{margin:0 0 4px;font-size:16px;font-weight:600}
+h2{font-size:32px;margin:6px 0 12px}
+p{margin:0 0 10px}.mut{color:var(--mut)}.sm{font-size:13px}.r{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.btn{display:block;width:100%;background:var(--blue);border:0;border-radius:12px;padding:13px 16px;font-weight:600;text-align:center;color:#fff;text-decoration:none;min-height:48px}
+.btn:disabled{opacity:.55}.btn.alt{background:var(--card2);color:var(--sky)}.btn.half{width:auto;padding:9px 14px;min-height:42px;font-size:14px}
+.lnk{background:none;border:0;color:var(--sky);font-weight:500;padding:8px 0;text-align:left}
+label{display:block;font-size:13px;font-weight:500;color:var(--mut);margin:12px 0 5px}
+input,textarea,select{width:100%;background:#060a13;border:1px solid #33446b;border-radius:11px;padding:12px 13px;font-size:16px}
+textarea{min-height:84px;resize:vertical}
+.bar{height:8px;background:var(--card2);border-radius:9px;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;background:var(--blue);border-radius:9px;transition:width .3s}.bar.ok i{background:var(--good)}
+.days{display:flex;gap:7px;overflow-x:auto;margin:0 -16px 12px;padding:2px 16px 4px;scrollbar-width:none}
+.day{flex:0 0 50px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:7px 0;text-align:center;font-size:11px;color:var(--mut)}
+.day b{display:block;color:#fff;font-size:18px;line-height:1.3}.day.on{border-color:var(--blue);background:#0b1c4a}.day u{display:block;height:4px;border-radius:4px;margin:4px 9px 0;background:var(--card2)}.day u.p{background:var(--deep)}.day u.w{background:var(--good)}
+.ring{--p:0;width:84px;height:84px;flex:none;border-radius:50%;background:conic-gradient(var(--blue) calc(var(--p)*1%),var(--card2) 0);display:grid;place-items:center}
+.ring div{width:66px;height:66px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:27px}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:10px}.four button{background:var(--card2);border:0;border-radius:10px;padding:10px 2px;font-size:13px;font-weight:600;min-height:44px}
+.big{font-size:32px}
+.tick{width:100%;background:none;border:0;text-align:left;display:flex;gap:14px;align-items:center;padding:0}
+.box{flex:none;width:34px;height:34px;border:2px solid #4a5f91;border-radius:10px;display:grid;place-items:center;font-weight:700;color:transparent}.on>.box{background:var(--good);border-color:var(--good);color:#00251a}
+.save{position:sticky;bottom:calc(66px + env(safe-area-inset-bottom));z-index:4}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:left;min-height:96px}
+.tile b{display:block;font-weight:600}.tile span{color:var(--mut);font-size:12.5px;line-height:1.35;display:block;margin-top:3px}.tile.hot{border-color:var(--blue);background:#0b1c4a}
+.lb{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.lb:first-of-type{border:0}.lb em{font-size:22px;width:26px;color:var(--sky)}.lb span{flex:1}.lb.me span{color:var(--sky);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:12px}.stats .card{margin:0;text-align:center;padding:12px 6px}.stats .hd{font-size:32px}
+.cal{display:grid;grid-template-columns:34px repeat(7,1fr);gap:5px;font-size:11px;color:var(--mut);align-items:center;text-align:center}.cal i{aspect-ratio:1;border-radius:7px;background:var(--card2);display:grid;place-items:center;font-style:normal;color:#fff;font-weight:600}.cal .p{background:var(--deep)}.cal .w{background:var(--good);color:#00251a}
+.shot{position:relative;border:2px dashed #3b4f80;border-radius:14px;min-height:104px;display:grid;place-items:center;text-align:center;font-size:13px;color:var(--mut);overflow:hidden;cursor:pointer;margin:0}
+.shot b{display:block;color:#fff;font-size:15px}.shot input{position:absolute;inset:0;opacity:0;cursor:pointer}.shot img{width:100%;height:100%;max-height:230px;object-fit:cover;display:block}.shot.has{border-style:solid;border-color:var(--good)}.shot:focus-within{outline:3px solid var(--sky)}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:10px}.wide{grid-column:1/-1}
+.pic{width:100%;border-radius:12px;display:block;margin:8px 0;background:var(--card2);min-height:80px}
+.seg{display:flex;background:var(--card2);border-radius:12px;padding:4px;margin-bottom:12px}.seg button{flex:1;border:0;background:none;border-radius:9px;padding:10px 4px;font-weight:600;font-size:14px;color:var(--mut)}.seg .on{background:var(--blue);color:#fff}
+.stage{display:flex;gap:5px;margin:12px 0 6px}.stage i{flex:1;height:12px;border-radius:3px;background:var(--card2);transform:skewX(-14deg)}.stage .on{background:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}.chips button{background:var(--card2);border:1px solid transparent;border-radius:10px;padding:9px 13px;min-width:42px;min-height:42px;font-size:14px}.chips .on{background:var(--blue)}
+.note{background:#0b1c4a;border-radius:12px;padding:12px 14px;margin-bottom:12px;font-size:14px}
+.reply{border-left:3px solid var(--blue);padding-left:12px;margin-top:8px}
+.agree{display:flex;gap:11px;align-items:flex-start;color:#fff;font-size:14px}.agree input{width:24px;height:24px;flex:none;accent-color:var(--blue)}
+.hero{overflow-x:clip;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;padding:36px 20px;max-width:440px;margin:0 auto}
+.hero .logo{font-size:min(76px,17vw);margin-bottom:12px}.band{background:var(--sky);color:#000;font-weight:700;text-align:center;letter-spacing:.06em;padding:9px;transform:skewX(-12deg);margin-bottom:22px;font-size:14px}.band span{display:block;transform:skewX(12deg)}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:20;max-width:528px;margin:auto;background:#fff;color:#000;border-radius:12px;padding:13px 16px;font-weight:500;display:none}
+#demo{background:var(--warn);color:#241a00;text-align:center;font-size:12.5px;font-weight:600;padding:6px 12px}
+details{border-top:1px solid var(--line);padding:11px 0}summary{cursor:pointer;font-weight:500}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:7px 4px;border-top:1px solid var(--line)}th{border:0;color:var(--mut);font-weight:500}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"><div class="hero"><div class="logo hd"><b>ALT</b><i>Evolution</i></div><p class="mut">Loading...</p></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+/* The link to the Google Sheet backend. While it is empty the app runs as a preview with made up members. */
+var API_URL = '';
+var Q = new URLSearchParams(location.search), DEMO_ON = !API_URL || Q.has('demo');
+var $ = function (s) { return document.querySelector(s); }, app = $('#app');
+var S = null, tab = 'today', sub = '', day = '', draft = null, cache = {}, C = null, segv = {}, wallSkip = 0;
+var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+var num = function (n) { return Number(n || 0).toLocaleString('en-AU'); };
+var url = function (u) { return /^https:\/\//.test(u || '') ? esc(u) : ''; };
+var KEY = 'altevo_token';
+var mem = { get: function () { try { return localStorage.getItem(KEY); } catch (e) { return null; } }, set: function (v) { if (DEMO_ON) return; try { v ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch (e) {} } };
+function toast(m) { var t = $('#toast'); t.textContent = m; t.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(function () { t.style.display = 'none'; }, 3800); }
+function api(fn) {
+  var args = [].slice.call(arguments, 1), p;
+  if (DEMO_ON) p = new Promise(function (r) { setTimeout(function () { r(DEMO.call(fn, args)); }, 60); });
+  else p = fetch(API_URL, { method: 'POST', body: JSON.stringify({ fn: fn, args: args }) }).then(function (r) { return r.json(); }, function () { throw new Error('Connection problem. Please check your internet and try again.'); });
+  return p.then(function (r) { if (!r.ok) { if (/LOGIN$/.test(r.err)) { mem.set(''); S = null; welcome('login'); throw new Error('Please log in again'); } throw new Error(r.err.replace(/^Error: /, '')); } return r.res; });
+}
+/* Runs a button action: shows it is working, stops double taps, shows any problem */
+function busy(b, fn) { if (b.disabled) return; var t = b.innerHTML; b.disabled = true; if (b.classList.contains('btn')) b.textContent = 'One moment...'; Promise.resolve().then(fn).catch(function (e) { toast(e.message); }).then(function () { if (b.isConnected) { b.disabled = false; b.innerHTML = t; } }); }
+
+/* dates */
+var plus = function (i, n) { return new Date(Date.parse(i + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10); };
+var gap = function (a, b) { return Math.round((Date.parse(b) - Date.parse(a)) / 864e5); };
+var fmt = function (i, o) { return new Date(i + 'T00:00:00Z').toLocaleDateString('en-AU', Object.assign({ timeZone: 'UTC' }, o)); };
+var minus = function () { return '\u2212'; };
+
+/* ---------- welcome, join, log in ---------- */
+function welcome(mode, name) {
+  var h = '<div class="hero"><div class="logo hd"><b>ALT</b><i>Evolution</i></div><div class="band"><span>STARTS 8 FEBRUARY 2027</span></div>';
+  if (mode === 'join') h += '<form id="f"><label for="n">First and last name</label><input id="n" autocomplete="name" required><label for="e">Email</label><input id="e" type="email" autocomplete="email" required><label for="p">Make a 4 number PIN</label><input id="p" inputmode="numeric" pattern="\\d{4}" maxlength="4" autocomplete="off" required><label for="c">Join code from your coach</label><input id="c" autocomplete="off" required><label class="agree"><input type="checkbox" id="a"><span>I have read how to win and the terms, and I agree.</span></label><button type="button" class="lnk" data-do="terms">Read how to win and the terms</button><button class="btn">Join the challenge</button></form><button class="lnk" data-go="login">Already joined? Log in</button>';
+  else if (mode === 'login') h += '<form id="f"><label for="n">First and last name</label><input id="n" autocomplete="name" required value="' + esc(name) + '"><label for="p">Your 4 number PIN</label><input id="p" type="password" inputmode="numeric" maxlength="4" autocomplete="off" required><p></p><button class="btn">Log in</button></form><div class="r"><button class="lnk" data-go="join">New here? Join</button><button class="lnk" data-do="forgot">Forgot PIN?</button></div>';
+  else if (mode === 'newpin') h += '<p>Your coach has reset your PIN. Type the reset code they gave you, then make a new PIN.</p><form id="f"><label for="c">Reset code</label><input id="c" inputmode="numeric" autocomplete="off" required><label for="p">New 4 number PIN</label><input id="p" inputmode="numeric" maxlength="4" autocomplete="off" required><p></p><button class="btn">Save my new PIN</button></form>';
+  else h += '<p style="font-size:18px;font-weight:600">Stronger than you believe.</p><p class="mut">Track your habits, log your steps, share your wins and see how far you come in 6 weeks.</p><button class="btn" data-go="join">Join the challenge</button><p></p><button class="btn alt" data-go="login">Log in</button>';
+  app.innerHTML = (DEMO_ON ? '<div id="demo">Preview with made up members. Nothing is saved.</div>' : '') + h + '</div>';
+  app.querySelectorAll('[data-go]').forEach(function (b) { b.onclick = function () { welcome(b.dataset.go); }; });
+  var f = $('#f'), b = f && f.querySelector('.btn'), v = function (i) { return $('#' + i).value.trim(); };
+  if (f) f.onsubmit = function (e) { e.preventDefault(); busy(b, function () {
+    if (mode === 'join') return api('signup', { name: v('n'), email: v('e'), pin: v('p'), code: v('c'), agree: $('#a').checked }).then(start);
+    if (mode === 'newpin') return api('newPin', name, v('c'), v('p')).then(start);
+    var n = v('n'); return api('login', n, v('p')).then(function (r) { r.newPin ? welcome('newpin', n) : start(r); });
+  }); };
+  var x = app.querySelector('[data-do=forgot]'); if (x) x.onclick = function () { var n = v('n'); if (!n) return toast('Type your name first'); busy(x, function () { return api('forgot', n).then(function () { toast('Done. Ask a coach for your reset code.'); }); }); };
+  x = app.querySelector('[data-do=terms]'); if (x) x.onclick = function () { busy(x, function () { return api('terms').then(function (r) { var d = document.createElement('div'); d.className = 'card'; d.innerHTML = rulesHtml(r); x.replaceWith(d); }); }); };
+}
+var rulesHtml = function (r) { return r.map(function (x) { return '<h3>' + esc(x.h) + '</h3><p class="mut pre">' + esc(x.t) + '</p>'; }).join(''); };
+function start(d) { S = d; mem.set(d.token); day = ''; tab = 'today'; sub = ''; draw(); }
+
+/* ---------- frame ---------- */
+var IC = { today: '<path d="M4 12l5 5L20 6"/>', steps: '<path d="M4 20l5-9 4 5 3-6 5 10z"/>', wall: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 16l5-5 5 5 3-3 5 5"/>', progress: '<path d="M5 20v-6M12 20V9M19 20V4"/>', more: '<path d="M4 7h16M4 12h16M4 17h16"/>' };
+function when() {
+  var c = S.cfg, g = gap(c.today, c.start);
+  if (g > 0) return g + (g === 1 ? ' day' : ' days') + ' until we start';
+  if (c.today > c.end) return 'Challenge complete. Great work!';
+  return 'Week ' + (Math.floor(-g / 7) + 1) + ' of ' + c.weeks + ' · Day ' + (1 - g);
+}
+var started = function () { return S.cfg.today >= S.cfg.start || S.me.tester; };
+var WK = function () { return Math.max(1, Math.min(S.cfg.weeks, Math.floor(gap(S.cfg.start, S.cfg.today) / 7) + 1)); };
+function draw() {
+  var pages = { today: today, steps: steps, wall: wall, progress: progress, more: more }, subs = { plan: plan, scans: scans, guide: guide, strength: strength, checkin: checkin, ask: ask, learn: learn, rules: rules, account: account, coach: coach };
+  app.innerHTML = (DEMO_ON ? '<div id="demo">Preview with made up members. Nothing is saved.</div>' : '') +
+    '<header><div class="in"><div><div class="hd">ALT <span>Evolution</span></div><small>' + when() + '</small></div><button class="who" id="acc">' + esc(S.me.name.split(' ')[0]) + '</button></div></header><main><div class="in" id="v"></div></main><nav><div class="in">' +
+    ['today', 'steps', 'wall', 'progress', 'more'].map(function (t) { return '<button data-t="' + t + '"' + (t === tab ? ' class="on" aria-current="page"' : '') + '><svg viewBox="0 0 24 24" aria-hidden="true">' + IC[t] + '</svg>' + t.charAt(0).toUpperCase() + t.slice(1) + '</button>'; }).join('') + '</div></nav>';
+  app.querySelectorAll('nav button').forEach(function (b) { b.onclick = function () { tab = b.dataset.t; sub = ''; wallSkip = 0; draw(); scrollTo(0, 0); }; });
+  $('#acc').onclick = function () { open('account'); };
+  (sub ? subs[sub] : pages[tab])($('#v'));
+  if (sub) { var k = document.createElement('button'); k.className = 'lnk'; k.textContent = '‹ Back'; k.onclick = function () { sub = ''; draw(); }; $('#v').prepend(k); }
+  $('#v').querySelectorAll('[data-open]').forEach(function (b) { b.onclick = function () { open(b.dataset.open); }; });
+}
+function open(s) { sub = s; draw(); scrollTo(0, 0); }
+function reload() { return api('me', S.token).then(function (d) { S = d; draw(); }); }
+var head = function (t) { return '<h2 class="hd">' + t + '</h2>'; };
+
+/* ---------- photos ---------- */
+function shrink(file, max) { return new Promise(function (ok, no) {
+  var u = URL.createObjectURL(file), i = new Image();
+  i.onload = function () { var k = Math.min(1, max / Math.max(i.width, i.height)), c = document.createElement('canvas'); c.width = Math.round(i.width * k); c.height = Math.round(i.height * k); var x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(i, 0, 0, c.width, c.height); URL.revokeObjectURL(u); ok(c.toDataURL('image/jpeg', .84)); };
+  i.onerror = function () { no(new Error('That photo would not open. Please try a screenshot or a different photo.')); }; i.src = u; }); }
+function pics(root) { root.querySelectorAll('img[data-id]').forEach(function (i) { var id = i.dataset.id; cache[id] = cache[id] || api('photo', S.token, id); cache[id].then(function (d) { i.src = d; }, function () { delete cache[id]; i.alt = 'Photo could not load'; }); }); }
+
+/* ---------- today ---------- */
+function getDay(d) { var l = S.logs.filter(function (x) { return x.date === d; })[0]; return Object.assign({ date: d, steps: 0, water: 0, sleep: 0, session: false, food: false, notes: '', habits: 0, photo: '' }, l); }
+function habits(d) { var c = S.cfg; return (d.steps >= c.steps) + (d.water >= c.water) + (d.sleep >= c.sleep) + !!d.session + !!d.food; }
+function pick() { var c = S.cfg; day = day || (c.today > c.end ? c.end : c.today); if (!draft || draft.date !== day) draft = getDay(day); return draft; }
+function strip() {
+  var c = S.cfg, last = c.today > c.end ? c.end : c.today, first = c.today < c.start ? c.today : c.start, h = '';
+  for (var d = first; d <= last; d = plus(d, 1)) { var n = getDay(d).habits; h += '<button class="day' + (d === day ? ' on' : '') + '" data-d="' + d + '">' + fmt(d, { weekday: 'short' }) + '<b>' + +d.slice(8) + '</b><u class="' + (n >= c.win ? 'w' : n ? 'p' : '') + '"></u></button>'; }
+  return '<div class="days">' + h + '</div>';
+}
+function bindStrip(v) { var s = v.querySelector('.days'); if (!s) return; s.scrollLeft = s.querySelector('.on') ? s.querySelector('.on').offsetLeft - 150 : 9999; s.querySelectorAll('.day').forEach(function (b) { b.onclick = function () { day = b.dataset.d; draft = null; draw(); }; }); }
+function today(v) {
+  var c = S.cfg;
+  if (!started()) {
+    v.innerHTML = '<div class="card"><p class="hd" style="font-size:64px;margin:0;color:var(--blue)">' + gap(c.today, c.start) + '</p><h3>days until your next evolution</h3><p class="mut">' + esc(c.welcome) + '</p></div>' + head('Get ready') + '<div class="tiles">' + tile('scans', 'Before photos and Evolt', 'Add these before day one', !S.scans.length) + tile('guide', 'Photo guide', 'How to take clear photos') + tile('plan', 'My meal plan', S.plan ? 'Your plan is ready' : 'Your coach will add it') + tile('rules', 'How to win', 'What you need to enter') + '</div>';
+    return;
+  }
+  var d = pick();
+  v.innerHTML = strip() + '<div class="card" id="sum"></div>' +
+    '<div class="card"><div class="r"><h3>Steps</h3><span class="mut sm">Goal ' + num(c.steps) + '</span></div><input id="st" inputmode="numeric" aria-label="Steps" placeholder="e.g. 8500" value="' + (d.steps || '') + '"><div class="bar" id="b1"><i></i></div><button class="lnk" id="snap">Read my steps from a screenshot</button></div>' +
+    '<div class="card"><div class="r"><h3>Water</h3><span><b class="hd big" id="w"></b> <span class="mut sm">/ ' + c.water + 'L</span></span></div><div class="four">' + [[-.25, minus() + '250ml'], [.25, '+250ml'], [.5, '+500ml'], [1, '+1L']].map(function (x) { return '<button data-w="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div><div class="bar" id="b2"><i></i></div></div>' +
+    '<div class="card"><div class="r"><h3>Sleep</h3><span><b class="hd big" id="s"></b> <span class="mut sm">/ ' + c.sleep + ' hrs</span></span></div><div class="four">' + [[-.5, minus() + '½ hr'], [.5, '+½ hr'], [1, '+1 hr'], [8, '8 hrs']].map(function (x) { return '<button data-s="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div><div class="bar" id="b3"><i></i></div></div>' +
+    '<div class="card"><button class="tick" id="se"><span class="box">✓</span><span><b>Air Locker session</b><br><span class="mut sm">I completed a session today</span></span></button></div>' +
+    '<div class="card"><button class="tick" id="fo"><span class="box">✓</span><span><b>Meal plan</b><br><span class="mut sm">I stuck to my meal plan today</span></span></button></div>' +
+    '<div class="card"><label for="no" style="margin-top:0">Notes (only you and the coaches see this)</label><textarea id="no" placeholder="How did today feel?">' + esc(d.notes) + '</textarea></div><div class="save"><button class="btn" id="sv">Save my day</button></div>';
+  var show = function () {
+    var n = habits(d), left = c.win - n;
+    $('#sum').innerHTML = '<div class="r" style="justify-content:flex-start;gap:16px"><div class="ring" style="--p:' + n * 20 + '"><div class="hd">' + n + '/5</div></div><div><h3>' + fmt(d.date, { weekday: 'long', day: 'numeric', month: 'short' }) + '</h3><span class="mut">' + (left > 0 ? left + ' more ' + (left === 1 ? 'habit' : 'habits') + ' for a win day' : n === 5 ? 'All 5. That is a perfect day!' : 'That is a win day!') + '</span></div></div>';
+    $('#w').textContent = d.water + 'L'; $('#s').textContent = d.sleep;
+    [[1, d.steps / c.steps], [2, d.water / c.water], [3, d.sleep / c.sleep]].forEach(function (x) { var b = $('#b' + x[0]); b.firstChild.style.width = Math.min(100, x[1] * 100) + '%'; b.classList.toggle('ok', x[1] >= 1); });
+    [['#se', d.session], ['#fo', d.food]].forEach(function (x) { $(x[0]).classList.toggle('on', !!x[1]); $(x[0]).setAttribute('aria-pressed', !!x[1]); });
+  };
+  show(); bindStrip(v);
+  $('#st').oninput = function () { d.steps = +this.value.replace(/\D/g, '') || 0; show(); };
+  v.querySelectorAll('[data-w]').forEach(function (b) { b.onclick = function () { d.water = Math.max(0, Math.min(15, d.water + +b.dataset.w)); show(); }; });
+  v.querySelectorAll('[data-s]').forEach(function (b) { b.onclick = function () { var x = +b.dataset.s; d.sleep = x === 8 ? 8 : Math.max(0, Math.min(24, d.sleep + x)); show(); }; });
+  $('#se').onclick = function () { d.session = !d.session; show(); }; $('#fo').onclick = function () { d.food = !d.food; show(); };
+  $('#no').oninput = function () { d.notes = this.value; };
+  $('#snap').onclick = function () { tab = 'steps'; draw(); scrollTo(0, 0); };
+  $('#sv').onclick = function () { busy(this, function () { return saveDay().then(function (n) { toast(n >= c.win ? 'Saved. That is a win day!' : 'Saved. Every bit counts.'); draw(); }); }); };
+}
+function saveDay() { var d = draft; return api('saveDay', S.token, d).then(function (n) { d.habits = n; S.logs = S.logs.filter(function (x) { return x.date !== d.date; }).concat(Object.assign({}, d)); return n; }); }
+
+/* ---------- steps ---------- */
+var LAP = [[0, 'Cranbourne'], [900, 'Sydney'], [1900, 'Brisbane'], [3600, 'Cairns'], [6300, 'Darwin'], [8200, 'Broome'], [10500, 'Perth'], [13300, 'Adelaide'], [14500, 'Home to Cranbourne']];
+function steps(v) {
+  if (!started()) { v.innerHTML = head('Step challenge') + '<div class="card"><h3>Opens on day one</h3><p class="mut">Take a screenshot of the steps on your phone or watch, add it here and the app reads the number for you. Together we are going to walk a lap of Australia.</p></div>'; return; }
+  var d = pick();
+  v.innerHTML = head('Step challenge') + strip() + '<div class="card"><h3>' + fmt(d.date, { weekday: 'long', day: 'numeric', month: 'short' }) + '</h3><p class="mut sm">Screenshot the steps on your phone or watch. We read the number and you check it.</p><label class="shot' + (d.photo ? ' has' : '') + '" id="drop"><span id="dl"><b>' + (d.photo ? 'Screenshot added' : 'Add my screenshot') + '</b>' + (d.photo ? 'Tap to change it' : 'Tap to choose a photo') + '</span><input type="file" accept="image/*" id="fi" aria-label="Add my steps screenshot"></label><label for="n">Steps</label><input id="n" inputmode="numeric" placeholder="or type them in" value="' + (d.steps || '') + '"><p></p><button class="btn" id="sv">Save my steps</button></div><div id="bd"><p class="mut">Loading the leaderboard...</p></div>';
+  bindStrip(v);
+  $('#n').oninput = function () { d.steps = +this.value.replace(/\D/g, '') || 0; };
+  $('#fi').onchange = function () {
+    var f = this.files[0], inp = this; if (!f) return; inp.disabled = true; $('#dl').innerHTML = '<b>Reading your steps...</b>This takes a few seconds'; $('#sv').disabled = true;
+    shrink(f, 1600).then(function (u) { return api('readSteps', S.token, u, d.date); }).then(function (r) {
+      d.photo = r.id; if (draft !== d || !$('#drop')) return; $('#drop').classList.add('has');
+      if (r.steps) { d.steps = r.steps; $('#n').value = r.steps; $('#dl').innerHTML = '<b>We read ' + num(r.steps) + ' steps</b>Check it is right, then save'; }
+      else { $('#dl').innerHTML = '<b>Screenshot added</b>We could not read the number. Please type it below'; $('#n').focus(); }
+    }).catch(function (e) { toast(e.message); if ($('#dl')) $('#dl').innerHTML = '<b>Try again</b>Tap to choose a photo'; }).then(function () { inp.disabled = false; inp.value = ''; if ($('#sv')) $('#sv').disabled = false; });
+  };
+  $('#sv').onclick = function () { busy(this, function () { if (!d.steps) throw new Error('Add your steps first'); return saveDay().then(function () { toast(num(d.steps) + ' steps saved'); draw(); }); }); };
+  api('board', S.token).then(function (b) {
+    if (!$('#bd')) return; var km = Math.round(b.total * .00075), at = km % 14500, laps = Math.floor(km / 14500), next = LAP.filter(function (x) { return x[0] > at; })[0], last = LAP.filter(function (x) { return x[0] <= at; }).pop();
+    $('#bd').innerHTML = '<div class="card"><h3>Our lap of Australia</h3><p class="mut sm">Everyone\'s steps added together. A full lap is about 14,500 km.</p><div class="r"><span><b class="hd big">' + num(km) + ' km</b></span><span class="mut sm">' + (laps ? laps + (laps === 1 ? ' lap' : ' laps') + ' done' : num(b.total) + ' steps') + '</span></div><div class="bar"><i style="width:' + Math.max(1, at / 145) + '%"></i></div><p class="sm" style="margin:10px 0 0">' + (last[0] ? 'Past ' + last[1] + '. ' : 'We have left Cranbourne. ') + '<b>' + num(next[0] - at) + ' km to ' + next[1] + '</b></p></div><div class="card"><h3>Top steppers, week ' + b.week + '</h3>' + rank(b.steps, function (x) { return num(x.n); }) + '</div>';
+  }).catch(function () { if ($('#bd')) $('#bd').innerHTML = '<p class="mut">The leaderboard could not load. Please try again soon.</p>'; });
+}
+function rank(l, f) { return l.length ? l.map(function (x, i) { return '<div class="lb' + (x.id === S.me.id ? ' me' : '') + '"><em class="hd">' + (i + 1) + '</em><span>' + esc(x.name) + '</span><b>' + f(x) + '</b></div>'; }).join('') : '<p class="mut sm">Nobody yet. Be the first!</p>'; }
+
+/* ---------- wall ---------- */
+function wall(v) {
+  v.innerHTML = head('Evolution wall') + '<div class="card"><label for="tx" style="margin-top:0">Share a win, a walk, a meal or a sweaty selfie</label><textarea id="tx" maxlength="300" placeholder="What are you proud of today?"></textarea><p></p><label class="shot" style="min-height:64px"><span id="wl"><b>Add a photo</b></span><input type="file" accept="image/*" id="wf" aria-label="Add a photo"></label><p></p><button class="btn" id="pb">Post it</button><p class="mut sm" style="margin:10px 0 0">Everyone in the challenge can see the wall.</p></div><div id="ps"><p class="mut">Loading...</p></div>';
+  var photo = '';
+  $('#wf').onchange = function () { if (this.files[0]) shrink(this.files[0], 1200).then(function (u) { photo = u; $('#wl').innerHTML = '<img src="' + u + '" alt="Your photo">'; }).catch(function (e) { toast(e.message); }); };
+  $('#pb').onclick = function () { busy(this, function () { return api('post', S.token, $('#tx').value, photo).then(function () { toast('Posted'); if (tab === 'wall' && !sub) draw(); }); }); };
+  posts(true);
+}
+function posts(first) {
+  if (first) wallSkip = 0;
+  return api('wall', S.token, wallSkip).then(function (r) {
+    var box = $('#ps'); if (!box) return; if (first) box.innerHTML = r.posts.length ? '' : '<div class="card"><h3>The wall is empty</h3><p class="mut">Be the first to post.</p></div>';
+    r.posts.forEach(function (p) {
+      var e = document.createElement('div'); e.className = 'card';
+      e.innerHTML = '<div class="r"><b>' + esc(p.name) + '</b><span class="mut sm">' + fmt(p.at.slice(0, 10), { day: 'numeric', month: 'short' }) + '</span></div>' + (p.photo ? '<img class="pic" data-id="' + esc(p.photo) + '" alt="Photo from ' + esc(p.name) + '">' : '') + '<p class="pre">' + esc(p.text) + '</p><div class="r"><button class="btn half ' + (p.cheered ? '' : 'alt') + '" data-c aria-pressed="' + p.cheered + '">💙 <span>' + p.cheers + '</span></button>' + (p.mine || S.me.coach ? '<button class="lnk sm" data-h>Remove</button>' : '') + '</div>' + p.comments.map(function (c) { return '<div class="reply sm"><b>' + esc(c.name) + '</b> ' + esc(c.text) + '</div>'; }).join('') + '<form class="r" style="margin-top:12px"><input maxlength="200" placeholder="Say something nice" aria-label="Comment"><button class="btn half alt">Send</button></form>';
+      box.append(e); pics(e);
+      e.querySelector('[data-c]').onclick = function () { var b = this; if (b.disabled) return; b.disabled = true; api('cheer', S.token, p.id).then(function (n) { p.cheered = !p.cheered; b.classList.toggle('alt', !p.cheered); b.setAttribute('aria-pressed', p.cheered); b.querySelector('span').textContent = n; }).catch(function (x) { toast(x.message); }).then(function () { b.disabled = false; }); };
+      var h = e.querySelector('[data-h]'); if (h) h.onclick = function () { if (h.dataset.sure) return busy(h, function () { return api('hidePost', S.token, p.id).then(function () { e.remove(); }); }); h.dataset.sure = 1; h.textContent = 'Tap again to remove'; };
+      e.querySelector('form').onsubmit = function (x) { x.preventDefault(); var i = this.querySelector('input'), f = this; busy(f.querySelector('button'), function () { return api('comment', S.token, p.id, i.value).then(function () { var c = document.createElement('div'); c.className = 'reply sm'; c.innerHTML = '<b>You</b> ' + esc(i.value); f.before(c); i.value = ''; }); }); };
+    });
+    wallSkip += r.posts.length;
+    if (r.more) { var m = document.createElement('button'); m.className = 'btn alt'; m.textContent = 'Show more'; m.onclick = function () { m.remove(); posts(); }; box.append(m); }
+  }).catch(function (e) { if ($('#ps')) $('#ps').innerHTML = '<p class="mut">' + esc(e.message) + '</p>'; });
+}
+
+/* ---------- progress ---------- */
+var STAGES = [[0, 'Base Camp'], [5, 'Build'], [12, 'Climb'], [20, 'Altitude'], [28, 'Summit'], [35, 'Evolved']];
+function progress(v) {
+  var c = S.cfg, win = {}, l = S.logs.filter(function (d) { return d.date >= c.start && d.date <= c.end; }), wins = 0, hab = 0, st = 0;
+  l.forEach(function (d) { win[d.date] = d.habits; hab += d.habits; st += d.steps; if (d.habits >= c.win) wins++; });
+  var last = c.today > c.end ? c.end : c.today, streak = 0, d = win[last] >= c.win ? last : plus(last, -1); while (win[d] >= c.win) { streak++; d = plus(d, -1); }
+  var days = Math.max(1, gap(c.start, last) + 1), si = STAGES.filter(function (s) { return wins >= s[0]; }).length - 1, nx = STAGES[si + 1], cal = '<b></b>' + 'MTWTFSS'.split('').map(function (x) { return '<b>' + x + '</b>'; }).join('');
+  for (var w = 0; w < c.weeks; w++) { cal += '<b>Wk ' + (w + 1) + '</b>'; for (var i = 0; i < 7; i++) { var n = win[plus(c.start, w * 7 + i)]; cal += '<i class="' + (n >= c.win ? 'w' : n ? 'p' : '') + '">' + (n || '') + '</i>'; } }
+  v.innerHTML = head('My evolution') + '<div class="card"><p class="mut sm" style="margin:0">You are at</p><p class="hd" style="font-size:46px;margin:2px 0;color:var(--sky)">' + STAGES[si][1] + '</p><div class="stage">' + STAGES.map(function (s, i) { return '<i class="' + (i <= si ? 'on' : '') + '"></i>'; }).join('') + '</div><p class="sm" style="margin:0">' + (nx ? (nx[0] - wins) + ' more win ' + (nx[0] - wins === 1 ? 'day' : 'days') + ' to reach <b>' + nx[1] + '</b>' : 'You made it all the way. Stronger than you believed.') + '</p></div>' +
+    '<div class="stats"><div class="card"><div class="hd">' + (c.today < c.start ? 0 : Math.round(hab / (days * 5) * 100)) + '%</div><span class="mut sm">Habits hit</span></div><div class="card"><div class="hd">' + streak + '</div><span class="mut sm">Win streak</span></div><div class="card"><div class="hd">' + wins + '</div><span class="mut sm">Win days</span></div></div>' +
+    '<button class="tile hot" data-open="scans" style="width:100%;margin-bottom:12px"><b>Before and after photos + Evolt</b><span>' + S.scans.length + ' of 10 added. These are your entry to win.</span></button>' +
+    '<div class="card"><h3>My challenge calendar</h3><p class="mut sm">Green is a win day. The number is how many habits you hit.</p><div class="cal">' + cal + '</div></div><div class="card"><h3>Most consistent</h3><div id="lb"><p class="mut sm">Loading...</p></div></div><div class="card"><button class="tick ' + (S.me.board ? 'on' : '') + '" id="sh" aria-pressed="' + S.me.board + '"><span class="box">✓</span><span><b>Show me on the leaderboards</b><br><span class="mut sm">Only your first name and last initial show</span></span></button></div>';
+  api('board', S.token).then(function (b) { if ($('#lb')) $('#lb').innerHTML = rank(b.habits, function (x) { return x.n + '%'; }); }).catch(function (e) { if ($('#lb')) $('#lb').textContent = e.message; });
+  $('#sh').onclick = function () { busy(this, function () { return api('showMe', S.token, !S.me.board).then(function () { S.me.board = !S.me.board; draw(); }); }); };
+}
+
+/* ---------- more ---------- */
+function tile(s, t, d, hot) { return '<button class="tile' + (hot ? ' hot' : '') + '" data-open="' + s + '"><b>' + t + '</b><span>' + d + '</span></button>'; }
+function more(v) {
+  var open = ciOpen(), rep = S.asks.filter(function (a) { return a.reply; }).length;
+  v.innerHTML = head('More') + (S.me.coach ? '<button class="btn" data-open="coach" style="margin-bottom:12px">Open the Coach area</button>' : '') + '<div class="tiles">' + tile('plan', 'My meal plan', S.plan ? 'Ready to open' : 'Your coach will add it', false) + tile('checkin', 'Weekly check in', open ? 'Open now' : 'Opens Sunday', open) + tile('scans', 'Before and after', 'Photos and Evolt scans') + tile('guide', 'Photo guide', 'How to take clear photos') + tile('strength', 'Strength test', 'Start test and retest') + tile('ask', 'Ask a coach', rep ? rep + (rep === 1 ? ' reply' : ' replies') : 'We are here to help') + tile('learn', 'Learn', 'Tips from the coaches') + tile('rules', 'How to win', 'Prizes and terms') + '</div>';
+}
+function plan(v) {
+  var p = S.plan, r = S.recipes, link = p && url(p.link);
+  v.innerHTML = head('My meal plan') + (p ? '<div class="card"><p class="mut sm" style="margin:0">Picked for you by your coach</p><p class="hd" style="font-size:40px;margin:4px 0">' + esc(p.name) + '</p>' + (p.cal ? '<p>' + esc(p.cal) + ' calories a day</p>' : '') + (p.note ? '<div class="note pre">' + esc(p.note) + '</div>' : '') + (link ? '<a class="btn" target="_blank" rel="noopener" href="' + link + '">Open and save my plan</a><p class="mut sm" style="margin:10px 0 0">Tap the download button once it opens to keep a copy on your phone. This plan is just for you, so please don\'t share it.</p>' : '<p class="mut">The link is being added. Check back soon.</p>') + '</div>' : '<div class="card"><h3>Your plan is on its way</h3><p class="mut">Here is how it works.</p><ol style="padding-left:20px;margin:0"><li>Do your Evolt scan at the studio</li><li>Your coach picks the right calories for your goal</li><li>Your plan shows up here</li></ol></div>') +
+    (url(r.link) ? '<div class="card"><h3>More recipes</h3><p class="mut pre">' + esc(r.how) + '</p><a class="btn alt" target="_blank" rel="noopener" href="' + url(r.link) + '">Open the recipes</a></div>' : '');
+}
+function scans(v) {
+  var sg = segv.scan || (S.cfg.today > plus(S.cfg.end, -7) ? 'After' : 'Before'), has = {}, w = S.me.consent; S.scans.forEach(function (s) { has[s.stage + s.slot] = s.id; });
+  v.innerHTML = head('Before and after') + '<div class="note">Add all 5 at the start and all 5 at the end. This is your entry to win. <b>Only you and the coaches can see these.</b></div><button class="btn alt" data-open="guide" style="margin-bottom:12px">How to take clear photos</button><div class="seg">' + ['Before', 'After'].map(function (x) { return '<button class="' + (x === sg ? 'on' : '') + '" data-g="' + x + '">' + x + '</button>'; }).join('') + '</div><div class="card"><div class="shots">' + ['Front', 'Back', 'Side 1', 'Side 2', 'Evolt scan'].map(function (s) { var id = has[sg + s]; return '<label class="shot' + (id ? ' has' : '') + (s === 'Evolt scan' ? ' wide' : '') + '"><span><b>' + s + '</b>' + (id ? 'Added. Tap to change' : 'Add photo') + '</span><input type="file" accept="image/*" data-s="' + s + '" aria-label="' + sg + ' ' + s + '"></label>'; }).join('') + '</div></div>' +
+    '<div class="card"><h3>See how far you have come</h3><div id="cmp"><button class="btn alt" id="sc">Show my photos side by side</button></div></div>' +
+    '<div class="card"><h3>Can we share your photos?</h3><p class="mut sm">It is completely up to you and it doesn\'t change your chance to win. If you say yes, we may use your before and after photos on our social media.</p>' + (w ? '<p>You said <b>' + (/^YES/.test(w) ? 'yes' : 'no thanks') + '</b>. You can change this any time.</p>' : '') + '<label for="cn">Type your full name to say yes</label><input id="cn" autocomplete="name"><p></p><div class="r"><button class="btn" id="cy">Yes, that\'s ok</button><button class="btn alt" id="cx">No thanks</button></div></div>';
+  v.querySelectorAll('[data-g]').forEach(function (b) { b.onclick = function () { segv.scan = b.dataset.g; draw(); }; });
+  v.querySelectorAll('[data-s]').forEach(function (i) { i.onchange = function () { var f = i.files[0], s = i.dataset.s, t = i.previousSibling; if (!f) return; i.disabled = true; t.innerHTML = '<b>' + s + '</b>Uploading...'; shrink(f, s === 'Evolt scan' ? 2000 : 1500).then(function (u) { return api('saveScan', S.token, sg, s, u); }).then(function (id) { S.scans = S.scans.filter(function (x) { return x.stage !== sg || x.slot !== s; }).concat({ stage: sg, slot: s, id: id }); t.innerHTML = '<b>' + s + '</b>Added. Tap to change'; i.parentNode.classList.add('has'); toast(sg + ' ' + s.toLowerCase() + ' added'); }).catch(function (e) { t.innerHTML = '<b>' + s + '</b>Try again'; toast(e.message); }).then(function () { i.disabled = false; i.value = ''; }); }; });
+  $('#sc').onclick = function () { $('#cmp').innerHTML = compare(S.scans); pics($('#cmp')); };
+  var say = function (yes) { return function () { busy(this, function () { return api('consent', S.token, yes, $('#cn').value).then(function () { S.me.consent = yes ? 'YES' : 'NO'; toast('Saved. Thank you!'); draw(); }); }); }; };
+  $('#cy').onclick = say(true); $('#cx').onclick = say(false);
+}
+function compare(list) { var h = {}; list.forEach(function (s) { h[s.stage + s.slot] = s.id; }); var im = function (g, s) { return h[g + s] ? '<img class="pic" data-id="' + esc(h[g + s]) + '" alt="' + g + ' ' + s + '">' : '<p class="mut sm">Not added yet</p>'; }; return ['Front', 'Back', 'Side 1', 'Side 2', 'Evolt scan'].filter(function (s) { return h['Before' + s] || h['After' + s]; }).map(function (s) { return '<p style="margin:12px 0 0"><b>' + s + '</b></p><div class="shots"><div><span class="mut sm">Before</span>' + im('Before', s) + '</div><div><span class="mut sm">After</span>' + im('After', s) + '</div></div>'; }).join('') || '<p class="mut">No photos yet.</p>'; }
+function guide(v) { v.innerHTML = head('Photo guide') + '<div class="note">Clear photos make a fair before and after, so follow the same steps both times.</div>' + S.guide.map(function (g, i) { return '<div class="card r" style="justify-content:flex-start;align-items:flex-start;gap:14px"><span class="hd" style="font-size:36px;color:var(--blue);min-width:22px">' + (i + 1) + '</span><div><h3>' + esc(g.h) + '</h3><span class="mut pre">' + esc(g.t) + '</span></div></div>'; }).join('') + '<button class="btn" data-open="scans">Add my photos</button>'; }
+function rules(v) { v.innerHTML = head('How to win') + '<div class="card">' + rulesHtml(S.rules) + '</div>'; }
+function learn(v) { v.innerHTML = head('Learn') + (S.learn.length ? S.learn.map(function (l) { return '<div class="card"><h3>' + esc(l.title) + '</h3><p class="mut pre">' + esc(l.text) + '</p>' + (url(l.link) ? '<a class="btn alt" target="_blank" rel="noopener" href="' + url(l.link) + '">Open the link</a>' : '') + '</div>'; }).join('') : '<p class="mut">Tips from the coaches will show here.</p>'); }
+
+var mmss = function (s) { return Math.floor(s / 60) + ':' + ('0' + Math.round(s % 60)).slice(-2); };
+var val = function (r, t) { return r ? (t === 'time' ? mmss(r.v) : r.v + 'kg x ' + r.reps) : ''; };
+function strength(v) {
+  var t = segv.str || 'Start', res = {}; S.results.forEach(function (r) { res[r.test + r.name] = r; }); var left = S.tests.filter(function (x) { return !res[t + x.name]; });
+  v.innerHTML = head('Strength test') + '<div class="seg">' + [['Start', 'Start test (week 1)'], ['Retest', 'Retest (final week)']].map(function (x) { return '<button class="' + (x[0] === t ? 'on' : '') + '" data-g="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>' +
+    S.tests.map(function (x, i) { var a = res['Start' + x.name], b = res['Retest' + x.name], cur = res[t + x.name], time = x.type === 'time'; return '<div class="card"><div class="r"><h3>' + esc(x.name) + '</h3><span class="mut sm">' + esc(x.target) + '</span></div>' + (cur ? '<p style="margin:4px 0 0"><b class="hd big">' + val(cur, x.type) + '</b> <span class="mut sm">Saved' + (t === 'Retest' && a ? '. You started at ' + val(a, x.type) : '') + '</span></p>' : '<div class="shots">' + (time ? [['Minutes', 'min'], ['Seconds', 'sec']] : [['Weight (kg)', 'kg'], ['Reps', 'reps']]).map(function (f, k) { return '<div><label for="x' + i + k + '">' + f[0] + '</label><input id="x' + i + k + '" inputmode="decimal" placeholder="' + f[1] + '"></div>'; }).join('') + '</div>' + (t === 'Retest' && a ? '<p class="mut sm" style="margin:8px 0 0">You started at ' + val(a, x.type) + '</p>' : '')) + '</div>'; }).join('') +
+    (left.length ? '<div class="card"><p class="sm">Only fill in the tests you did. Please double check, because results lock once they are saved.</p><button class="btn" id="sv">Save my ' + (t === 'Start' ? 'start test' : 'retest') + '</button></div>' : '');
+  v.querySelectorAll('[data-g]').forEach(function (b) { b.onclick = function () { segv.str = b.dataset.g; draw(); }; });
+  if (left.length) $('#sv').onclick = function () { busy(this, function () {
+    var out = []; S.tests.forEach(function (x, i) { var a = $('#x' + i + '0'), b = $('#x' + i + '1'); if (!a) return; var p = +a.value || 0, q = +b.value || 0; if (!p && !q) return; if (x.type !== 'time' && (!p || !q)) throw new Error('Please add both weight and reps for ' + x.name); out.push(x.type === 'time' ? { name: x.name, v: p * 60 + q } : { name: x.name, v: p, reps: q }); });
+    return api('strength', S.token, t, out).then(function () { toast('Saved. Strong work!'); return reload(); }); }); };
+}
+/* Opens every Sunday and closes Monday night. Monday counts for the week just finished. */
+function ciWeek() { var wd = new Date(S.cfg.today + 'T00:00:00Z').getUTCDay(), g = gap(S.cfg.start, S.cfg.today); return Math.floor((g - (wd === 1 ? 1 : 0)) / 7) + 1; }
+function ciOpen() { var wd = new Date(S.cfg.today + 'T00:00:00Z').getUTCDay(), w = ciWeek(); return (wd === 0 || wd === 1) && w >= 1 && w <= S.cfg.weeks && !S.checkins.some(function (c) { return c.week === w; }); }
+function checkin(v) {
+  var op = ciOpen(), w = ciWeek(), ans = [];
+  v.innerHTML = head('Weekly check in') + (op ? '<form class="card" id="cf"><h3>Week ' + w + '</h3>' + S.questions.map(function (q, i) { var o = q.type === 'scale' ? ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10'] : q.type === 'yesno' ? ['Yes', 'No'] : q.type === 'choice' ? q.options : null; return '<label for="q' + i + '">' + esc(q.q) + (q.type === 'scale' ? ' (10 is best)' : '') + '</label>' + (o ? '<div class="chips" data-q="' + i + '">' + o.map(function (x) { return '<button type="button">' + esc(x) + '</button>'; }).join('') + '</div>' : '<textarea id="q' + i + '" data-t="' + i + '"></textarea>'); }).join('') + '<p></p><button class="btn">Send my check in</button></form>' : '<div class="card"><h3>' + (S.checkins.some(function (c) { return c.week === w; }) ? 'You are all checked in' : 'Check in is closed right now') + '</h3><p class="mut">It opens every Sunday and closes Monday night.</p></div>') +
+    S.checkins.slice().reverse().map(function (c) { return '<div class="card"><h3>Week ' + c.week + '</h3>' + qa(c.answers) + (c.reply ? '<div class="reply"><b>Your coach</b><br><span class="pre">' + esc(c.reply) + '</span></div>' : '') + '</div>'; }).join('');
+  if (!op) return;
+  v.querySelectorAll('.chips button').forEach(function (b) { b.onclick = function () { ans[b.parentNode.dataset.q] = b.textContent; b.parentNode.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); }); }; });
+  $('#cf').onsubmit = function (e) { e.preventDefault(); busy(this.querySelector('.btn'), function () { v.querySelectorAll('[data-t]').forEach(function (t) { ans[t.dataset.t] = t.value.trim(); }); var a = S.questions.map(function (q, i) { return { q: q.q, a: ans[i] || '' }; }); if (!a.some(function (x) { return x.a; })) throw new Error('Please answer at least one question'); return api('checkin', S.token, w, a).then(function () { toast('Sent. Thanks for checking in!'); return reload(); }); }); };
+}
+var qa = function (a) { return a.filter(function (x) { return x.a; }).map(function (x) { return '<p class="sm" style="margin:6px 0"><span class="mut">' + esc(x.q) + '</span><br>' + esc(x.a) + '</p>'; }).join(''); };
+function ask(v) {
+  v.innerHTML = head('Ask a coach') + '<div class="card"><label for="aq" style="margin-top:0">What can we help with?</label><textarea id="aq" maxlength="1000"></textarea><p></p><button class="btn" id="as">Send my question</button><p class="mut sm" style="margin:10px 0 0">Only you and the coaches can see this. The reply will show here.</p></div>' + S.asks.slice().reverse().map(function (a) { return '<div class="card"><p class="pre" style="margin:0">' + esc(a.q) + '</p>' + (a.reply ? '<div class="reply"><b>Your coach</b><br><span class="pre">' + esc(a.reply) + '</span></div>' : '<p class="mut sm" style="margin:6px 0 0">Waiting for a reply</p>') + '</div>'; }).join('');
+  $('#as').onclick = function () { busy(this, function () { return api('ask', S.token, $('#aq').value).then(function () { toast('Sent to the coaches'); return reload(); }); }); };
+}
+function account(v) {
+  v.innerHTML = head(esc(S.me.name)) + '<div class="card"><h3>Put the app on your phone</h3><p class="mut"><b>iPhone:</b> open this page in Safari, tap Share, then Add to Home Screen.<br><b>Android:</b> open it in Chrome, tap the 3 dots, then Add to Home screen.</p></div><div class="card"><label for="np" style="margin-top:0">Change my PIN (4 numbers)</label><input id="np" inputmode="numeric" maxlength="4" autocomplete="off"><p></p><button class="btn alt" id="cp">Save my new PIN</button></div><button class="btn alt" id="lo">Log out</button>';
+  $('#cp').onclick = function () { busy(this, function () { return api('changePin', S.token, $('#np').value).then(function (t) { S.token = t; mem.set(t); $('#np').value = ''; toast('Your PIN is changed'); }); }); };
+  $('#lo').onclick = function () { mem.set(''); S = null; cache = {}; C = null; draft = null; sub = ''; welcome(); };
+}
+
+/* ---------- coach area ---------- */
+function coach(v) {
+  if (!S.me.coach) return; var t = segv.co || 'Members';
+  v.innerHTML = head('Coach area') + '<div class="seg">' + ['Members', 'Questions', 'Check ins', 'Post a tip'].map(function (x) { return '<button class="' + (x === t ? 'on' : '') + '" data-g="' + x + '">' + x + '</button>'; }).join('') + '</div><div id="co"><p class="mut">Loading...</p></div>';
+  v.querySelectorAll('[data-g]').forEach(function (b) { b.onclick = function () { segv.co = b.dataset.g; draw(); }; });
+  if (t === 'Post a tip') {
+    $('#co').innerHTML = '<div class="card"><label for="tt" style="margin-top:0">Title</label><input id="tt" maxlength="120"><label for="tm">Message</label><textarea id="tm"></textarea><label for="tl">Link (optional)</label><input id="tl" placeholder="https://"><p></p><button class="btn" id="tp">Post to the Learn page</button></div>';
+    $('#tp').onclick = function () { busy(this, function () { return api('coachTip', S.token, $('#tt').value, $('#tm').value, $('#tl').value.trim()).then(function () { toast('Posted'); return reload(); }); }); }; return;
+  }
+  api('coachData', S.token).then(function (d) { C = d; var o = $('#co'); if (!o || sub !== 'coach') return;
+    if (t === 'Members') {
+      var ms = d.members.filter(function (m) { return !m.coach; }), no = ms.filter(function (m) { return m.active && !m.plan; }).length;
+      o.innerHTML = '<div class="stats"><div class="card"><div class="hd">' + ms.length + '</div><span class="mut sm">Members</span></div><div class="card"><div class="hd">' + no + '</div><span class="mut sm">Need a plan</span></div><div class="card"><div class="hd">' + ms.filter(function (m) { return m.scans.filter(function (s) { return s.stage === 'Before'; }).length < 5; }).length + '</div><span class="mut sm">Before not done</span></div></div><input id="fs" placeholder="Search a name" aria-label="Search a name"><p></p><div class="card" id="ml" style="padding:4px 16px"></div>';
+      var list = function () { var q = $('#fs').value.toLowerCase(), ml = $('#ml'); ml.innerHTML = ''; ms.filter(function (m) { return m.name.toLowerCase().indexOf(q) >= 0; }).sort(function (a, b) { return a.name.localeCompare(b.name); }).forEach(function (m) { ml.append(member(m, d)); }); };
+      $('#fs').oninput = list; list();
+    } else {
+      var isAsk = t === 'Questions', items = isAsk ? d.asks : d.checkins;
+      o.innerHTML = items.length ? '' : '<p class="mut">Nothing here yet.</p>';
+      items.sort(function (a, b) { return !!a.reply - !!b.reply; }).forEach(function (q) { var e = document.createElement('div'); e.className = 'card'; e.innerHTML = '<div class="r"><h3>' + esc(q.name) + '</h3><span class="mut sm">' + (isAsk ? esc(q.at) : 'Week ' + q.week) + '</span></div>' + (isAsk ? '<p class="pre">' + esc(q.q) + '</p>' : qa(q.answers)) + '<textarea aria-label="Reply to ' + esc(q.name) + '" placeholder="Write a reply">' + esc(q.reply) + '</textarea><p></p><button class="btn ' + (q.reply ? 'alt' : '') + '">' + (q.reply ? 'Update reply' : 'Send reply') + '</button>'; e.querySelector('.btn').onclick = function () { busy(this, function () { return api('coachReply', S.token, isAsk ? 'ask' : 'checkin', q.row, e.querySelector('textarea').value).then(function () { toast('Reply sent'); }); }); }; o.append(e); });
+    }
+  }).catch(function (e) { if ($('#co')) $('#co').innerHTML = '<p class="mut">' + esc(e.message) + '</p>'; });
+}
+function member(m, d) {
+  var e = document.createElement('details'), b = m.scans.filter(function (s) { return s.stage === 'Before'; }).length, ex = [];
+  e.innerHTML = '<summary>' + esc(m.name) + (m.active ? '' : ' (paused)') + ' <span class="sm" style="color:var(--' + (m.plan ? 'good' : 'warn') + ')">' + (m.plan ? esc(m.plan) : 'Needs a plan') + '</span>' + (m.reset && m.reset.indexOf('CODE') ? ' <span class="sm" style="color:var(--warn)">Forgot PIN</span>' : '') + '</summary>';
+  e.ontoggle = function () {
+    if (!e.open || e.dataset.done) return; e.dataset.done = 1; var x = document.createElement('div');
+    m.strength.forEach(function (s) { if (ex.indexOf(s.name) < 0) ex.push(s.name); }); var g = function (t, n) { return m.strength.filter(function (s) { return s.test === t && s.name === n; })[0]; }, f = function (r) { return r ? (r.reps ? r.v + 'kg x ' + r.reps : mmss(r.v)) : ''; };
+    x.innerHTML = '<p class="mut sm" style="margin-top:8px">' + esc(m.email) + '<br>' + m.wins + ' win days, ' + m.days + ' days logged, ' + num(m.steps) + ' steps' + (m.last ? ', last logged ' + fmt(m.last, { day: 'numeric', month: 'short' }) : '') + '<br>Photos: before ' + b + ' of 5, after ' + (m.scans.length - b) + ' of 5. Sharing: ' + (/^YES/.test(m.consent) ? 'said yes' : /^NO/.test(m.consent) ? 'said no' : 'not answered') + '</p><label>Meal plan</label><select aria-label="Meal plan"><option value="">No plan yet</option>' + d.plans.map(function (p) { return '<option' + (p.name === m.plan ? ' selected' : '') + ' value="' + esc(p.name) + '">' + esc(p.name) + (p.cal ? ' (' + esc(p.cal) + ' cal)' : '') + '</option>'; }).join('') + '</select><label>Note for the member (optional)</label><input class="nt" maxlength="300" aria-label="Note for the member" value="' + esc(m.note) + '"><p></p><button class="btn" data-a="plan">Save plan</button>' +
+      (ex.length ? '<table style="margin-top:12px"><tr><th>Strength</th><th>Start</th><th>Retest</th></tr>' + ex.map(function (n) { return '<tr><td>' + esc(n) + '</td><td>' + f(g('Start', n)) + '</td><td>' + f(g('Retest', n)) + '</td></tr>'; }).join('') + '</table>' : '') + '<div class="r" style="flex-wrap:wrap"><button class="lnk" data-a="pics">See photos</button><button class="lnk" data-a="pin">Reset PIN</button><button class="lnk" data-a="act">' + (m.active ? 'Pause access' : 'Turn access on') + '</button></div><div class="px"></div>';
+    e.append(x); var q = function (a) { return x.querySelector('[data-a=' + a + ']'); }, px = x.querySelector('.px');
+    q('plan').onclick = function () { var pl = x.querySelector('select').value, nt = x.querySelector('.nt').value; busy(this, function () { return api('coachPlan', S.token, m.id, pl, nt).then(function () { m.plan = pl; m.note = nt; var s = e.querySelector('summary span'); s.textContent = pl || 'Needs a plan'; s.style.color = 'var(--' + (pl ? 'good' : 'warn') + ')'; toast('Saved. ' + m.name.split(' ')[0] + (pl ? ' can open it now' : ' has no plan')); }); }); };
+    q('pics').onclick = function () { px.innerHTML = compare(m.scans); pics(px); };
+    q('pin').onclick = function () { busy(this, function () { return api('coachResetPin', S.token, m.id).then(function (c) { px.innerHTML = '<div class="note">Give ' + esc(m.name) + ' this reset code: <b>' + esc(c) + '</b>. They log in with any PIN, type the code, then make a new PIN.</div>'; }); }); };
+    q('act').onclick = function () { busy(this, function () { return api('coachActive', S.token, m.id, !m.active).then(function () { toast(m.active ? 'Access paused' : 'Access is on'); draw(); }); }); };
+  };
+  return e;
+}
+
+/* ---------- go ---------- */
+function load(s) { return new Promise(function (ok, no) { var e = document.createElement('script'); e.src = s; e.onload = ok; e.onerror = no; document.head.append(e); }); }
+(function () {
+  if (DEMO_ON) return load('backend.js').then(function () { return load('demo.js'); }).then(function () { var t = DEMO.seed(Q.has('early')); Q.has('welcome') ? welcome() : api('me', t[Q.has('coach') ? 'Coach Demo' : 'Alex Demo']).then(start); }).catch(function () { app.textContent = 'The preview could not load. Please refresh.'; });
+  var t = mem.get(); if (!t) return welcome();
+  api('me', t).then(start).catch(function (e) { if (mem.get()) { app.innerHTML = '<div class="hero"><p>' + esc(e.message) + '</p><button class="btn" onclick="location.reload()">Try again</button></div>'; } });
+})();
+/* Fresh numbers when the app is opened again after a while */
+var away = 0; document.addEventListener('visibilitychange', function () { if (document.hidden) away = Date.now(); else if (S && !DEMO_ON && Date.now() - away > 18e5) { draft = null; day = ''; reload().catch(function () {}); } });
+</script>
+</body>
+</html>
