@@ -90,8 +90,10 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;p
 <div id="toast" role="status" aria-live="polite"></div>
 <script>
 /* The link to the Google Sheet backend. While it is empty the app runs as a preview with made up members. */
-var API_URL = '';
-var Q = new URLSearchParams(location.search), DEMO_ON = !API_URL || Q.has('demo');
+var API_URL = 'https://script.google.com/macros/s/AKfycbys_QwKe2wheKtScY6Ygow467ABPqR5n4Xy55l_sQe-1YJjchSCEg7pb3E7eNSaJxsYIg/exec';
+/* false = the normal link shows the preview and ?live opens the real app. Change to true on launch day. */
+var LAUNCHED = false;
+var Q = new URLSearchParams(location.search), DEMO_ON = !API_URL || Q.has('demo') || (!LAUNCHED && !Q.has('live'));
 var $ = function (s) { return document.querySelector(s); }, app = $('#app');
 var S = null, tab = 'today', sub = '', day = '', draft = null, cache = {}, C = null, segv = {}, wallSkip = 0;
 var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
